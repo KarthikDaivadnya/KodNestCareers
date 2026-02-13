@@ -32,5 +32,6 @@ logs
 Thumbs.db
 
 # Runtime
-tmp
+tmp/*
+!tmp/pdfs/
 .turbo
